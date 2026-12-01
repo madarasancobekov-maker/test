@@ -35,9 +35,9 @@ $c = $a + $b;
 
 [Текст](http://google.com)
 
-![Картинка](https://octodex.github.com/images/nyantocat.gif)
+![Картинка](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)
 
-[![Картинка](https://octodex.github.com/images/nyantocat.gif)](http://google.com)
+![Картинка](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)
 
 Item      | Value | Quantity
 :-------- |:-----:| -------:
